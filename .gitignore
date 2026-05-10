@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+ai_engine/chromadb_data/
+backend/venv/
+frontend/node_modules/
+dist/
+build/
